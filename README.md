@@ -1,11 +1,11 @@
 ```html
 <div align="center">
 
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&height=150&color=0:102A2A,100:2D6A63&text=Hi,%20I'm%20Pawan%20👋&fontColor=D1FAE5&fontSize=42&fontAlignY=38&animation=fadeIn"/>
+<img src="https://capsule-render.vercel.app/api?type=waving&color=102A2A,2D6A63&height=150&section=header&text=Hi%2C%20I%27m%20Pawan%20%F0%9F%91%8B&fontSize=42&fontColor=D1FAE5&fontAlignY=38" width="100%" alt="Hi, I'm Pawan"/>
 
 <br><br>
 
-*Building systems that solve problems, not just code that runs.* ✨
+<i>Building systems that solve problems, not just code that runs.</i> ✨
 
 </div>
 ```
